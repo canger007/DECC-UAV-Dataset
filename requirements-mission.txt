@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional 20 Hz simulator and independent message-log validator
+numba==0.60.0

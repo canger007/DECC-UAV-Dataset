@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and identify the repository commit used."
+title: "DECC-UAV research code and data for How Collision-Aware Multi-UAV Coordination Influences Operational Performance"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Linshun
+  - family-names: Qin
+    given-names: Chuhao
+  - family-names: Pournaras
+    given-names: Evangelos
+repository-code: "https://github.com/canger007/DECC-UAV-Dataset"
+keywords:
+  - UAV coordination
+  - multi-agent systems
+  - decentralized task allocation
+  - collision awareness
+  - sensing

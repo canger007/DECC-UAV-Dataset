@@ -1,0 +1,6 @@
+# Offline result analysis, plots, generation and M-SET replay (Python 3.9–3.12)
+numpy==2.0.2
+pandas==2.3.3
+matplotlib==3.9.4
+mpltern==1.0.4
+networkx==3.2.1
