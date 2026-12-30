@@ -1,0 +1,29 @@
+{
+  "Baseline": {
+    "messages": 3811,
+    "previous_bytes": 1137583,
+    "bit_packed_bytes": 812306,
+    "adaptive_encoded_bytes": 512207,
+    "nonbinary_messages": 3811,
+    "max_value": 154,
+    "modes": {
+      "sparse_zlib": 82,
+      "dense_zlib": 443,
+      "original_zlib": 2557,
+      "sparse": 729
+    }
+  },
+  "DECC-UAV": {
+    "messages": 3811,
+    "previous_bytes": 93821103,
+    "bit_packed_bytes": 31239058,
+    "adaptive_encoded_bytes": 3140531,
+    "nonbinary_messages": 2434,
+    "max_value": 12,
+    "modes": {
+      "dense_zlib": 3768,
+      "original_zlib": 43
+    }
+  },
+  "scope": "Offline lossless re-encoding of recorded simulation messages, same codec for both methods, one codec identifier byte per packet. Not an APF or network simulation, not runtime or peak memory measurement. No network headers included."
+}

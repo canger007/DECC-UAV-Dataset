@@ -1,0 +1,3 @@
+method,sensing_efficiency_pct,potential_events,distance_m,battery_drop_pp
+Baseline,91.66,15,3863.9,48
+DECC-UAV,88.08,10,3223.6,46

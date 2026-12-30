@@ -1,0 +1,11 @@
+{
+  "method": "DECC-UAV",
+  "target": "random_2400_0.5_01",
+  "run": 0,
+  "bytes_and_counts_verified": true,
+  "hash_verified": true,
+  "all_requested_hover_verified_from_messages": true,
+  "landing_events_verified": 128,
+  "maximum_speed_observed_m_s": 8.500000000003185,
+  "note": "Independent log check of bytes, task-point hover durations and speed. Swept-segment safety is checked at every simulator step; this audit does not independently repeat all pairwise separation checks."
+}

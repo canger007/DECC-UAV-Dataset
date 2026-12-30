@@ -1,0 +1,19 @@
+{
+  "Baseline": {
+    "original_compact_bytes": 5407872,
+    "compressed_candidate_library_bytes": 272690,
+    "per_agent_max_bytes": 2195,
+    "per_agent_min_bytes": 2039,
+    "roundtrip_verified_all_128_agents": true,
+    "sha256": "5c8040a04ebc52656d1b31340845268c8956bebe6f370dc4587babffeade92cb"
+  },
+  "DECC-UAV": {
+    "original_compact_bytes": 63079552,
+    "compressed_candidate_library_bytes": 887134,
+    "per_agent_max_bytes": 7884,
+    "per_agent_min_bytes": 5631,
+    "roundtrip_verified_all_128_agents": true,
+    "sha256": "368af4e220d36967b144bceba98fc42c48fdf470ca3ed6f2bd5030250b9bc626"
+  },
+  "scope": "Actual per-agent file serialization sizes, same zlib level 9, lossless. Stored-library cost only. Decoding and working vectors need separate live memory; not runtime RAM."
+}

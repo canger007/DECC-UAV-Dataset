@@ -1,0 +1,9 @@
+method,uav,distance_m,battery_drop_pp
+Baseline,1,975.5,12
+DECC-UAV,1,571.4,10
+Baseline,2,1105.2,13
+DECC-UAV,2,709.8,11
+Baseline,3,860.9,11
+DECC-UAV,3,922.3,12
+Baseline,4,922.3,12
+DECC-UAV,4,1020.1,13

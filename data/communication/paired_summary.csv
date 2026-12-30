@@ -1,0 +1,10 @@
+﻿metric,unit,Baseline,DECC-UAV
+Allocation communication,MB,0.512207,3.140531
+Execution communication,MB,187.0041,156.52565
+Total communication,MB,187.516307,159.666181
+Compressed stored candidate libraries,MB,0.27269,0.887134
+Peak encoded execution state and intent cache,kB,12.348,9.996
+Selected waypoint storage,kB,11.328,7.632
+All missions completed,minutes,61.958333333333336,54.83833333333334
+Total sensing completed,minutes,3072.0,3072.0
+Minimum continuous separation,m,25.000114502199505,25.000259709501638
